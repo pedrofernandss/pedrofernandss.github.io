@@ -46,7 +46,7 @@ def create_md(lines: list, layout: list):
         if len(layout) == len(HEADER_UPDATED):
             md += f"\ncategory: {item[layout.index('category')]}"
         else:
-            md += "\ncategory: manuscripts"
+            md += "\ncategory: journals"
         md += f"\npermalink: /publication/{html_filename}"
         if len(str(item[layout.index('excerpt')])) > 5:
             md += f"\nexcerpt: '{html_escape(item[layout.index('excerpt')])}'"
