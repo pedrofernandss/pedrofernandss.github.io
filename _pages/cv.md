@@ -50,7 +50,7 @@ Work experience
 
 * **Undergraduate Researcher – Data Science**, Bioenergetics and Metabolism Laboratory, UnB — *Feb 2023 – Jan 2024*
   * Analyzed behavioral, metabolic, and histological datasets and built Python/R scripts and dashboards for researchers.
-  * Conducted statistical analyses of controlled preclinical experiments with animal models, comparing treatment and control groups through hypothesis testing (t-tests, ANOVA, Mann-Whitney) to evaluate the effects of drugs and compounds on behavioral and metabolic outcomes.
+  * Conducted statistical analyses of controlled preclinical experiments with animal models, comparing treatment and control groups through hypothesis testing (t-tests, ANOVA, Mann-Whitney) to evaluate the effects of drugs and compounds for the treatment of obesity and diabetes on behavioral and metabolic outcomes.
   * Maintained a Python/OpenCV automated data extraction system, reducing the need for continuous human supervision.
   * Built dashboards to monitor demand, supply, and waiting lists in Brazil's public healthcare system using SIM and SINASC data.
 
